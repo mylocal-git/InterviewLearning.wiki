@@ -1,1 +1,0 @@
-[Resume](https://github.com/mylocal-git/InterviewLearning/files/5728562/SaiKiran_Boorla_Resume_Updated.pdf)
